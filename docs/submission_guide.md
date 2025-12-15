@@ -25,7 +25,7 @@ week1_{学籍番号}_{氏名}
 ├── pyproject.toml
 ├── README.md
 ├── uv.lock
-└── week1_report_{学籍番号番}_{氏名}.pdf
+└── week1_report_{学籍番号}_{氏名}.pdf
 ```
 
 ## 注意点
