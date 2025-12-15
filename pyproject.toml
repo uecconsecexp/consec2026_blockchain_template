@@ -1,0 +1,17 @@
+[project]
+name = "pychain"
+version = "0.1.0"
+description = "Contents Security Experiment Part 3 (Blockchain)"
+readme = "README.md"
+authors = [
+    { name = "Iwamoto-Watanabe Lab", email = "csec_exp2025@oslab.inf.uec.ac.jp" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "ecdsa>=0.19.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.1",
+]
