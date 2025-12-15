@@ -12,6 +12,8 @@
 
 また，余力がある人向けに[発展課題](./docs/pychain_adv.md)を用意しています。
 
+課題提出のフォーマットは [この資料](./docs/submission_template.md) を参照して下さい。
+
 ## 事前準備
 
 本実験では，Git と[uv](https://github.com/astral-sh/uv)を利用します。
