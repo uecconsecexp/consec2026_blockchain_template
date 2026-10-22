@@ -1,4 +1,4 @@
-# コンテンツセキュリティ実験 1 周目: ブロックチェーン実装
+# コンテンツセキュリティ実験2周目: ブロックチェーン実装
 
 本実験では，Pythonを使って簡単なブロックチェーン（PyChain）を実装します。
 **穴埋め形式**でコードを完成させながら，ブロックチェーンの基本的な仕組みを学びます。
@@ -22,19 +22,19 @@ IEDへのインストール方法や基本的な使い方はuvの参考資料を
 次のコマンドをターミナルで実行し，本レポジトリを取得して下さい。
 
 ```bash
-git clone https://github.com/uecconsecexp/consec2025_blockchain_template.git
+git clone https://github.com/uecconsecexp/consec2026_blockchain_template.git
 ```
 
 そのままでも支障はありませんが，テンプレートのフォルダ名は `mv` コマンドでわかりやすいものに変えましょう。
 
 ```bash
-mv consec2025_blockchain_template consec2025_blockchain
+mv consec2026_blockchain_template consec2026_blockchain
 ```
 
 次のコマンドを実行し，依存パッケージおよび仮想環境の構築をして下さい。
 
 ```bash
-cd consec2025_blockchain
+cd consec2026_blockchain
 uv sync
 ```
 
