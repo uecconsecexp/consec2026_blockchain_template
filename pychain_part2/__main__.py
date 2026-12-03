@@ -1,6 +1,6 @@
 """
 実行方法:
-    uv run -m pychain_part2_sol
+    uv run -m pychain_part2
 """
 
 import time
